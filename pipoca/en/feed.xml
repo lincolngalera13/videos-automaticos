@@ -33,7 +33,50 @@ Disclosure: narration uses a synthetic (AI-generated) voice. Stories, characters
     <podcast:locked owner="lincoln.galera@gmail.com">no</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <generator>pipoca build_feed.py</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 05:11:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:41:17 +0000</lastBuildDate>
+    <item>
+      <title>Goldilocks and the Three Bears</title>
+      <itunes:title>Goldilocks and the Three Bears</itunes:title>
+      <description><![CDATA[<p>In an English forest, Lia follows a butterfly and discovers a bear family's home. Today Popcorn tells “Goldilocks and the Three Bears,” a gentle children's adaptation of Robert Southey's classic tale, perfect for bedtime.</p><p>Lia finds three bowls of porridge, three chairs, and three beds. When the family returns, she explains what happened, says sorry, and helps repair the chair. Together, they share a meal, and Lia follows the trail home before sunset.</p><p>⏱️ Chapters<br/>0:00 Opening with Popcorn<br/>0:22 The three bears' cottage<br/>1:41 Lia finds the forest cottage<br/>2:56 The three bowls of porridge<br/>4:07 The three chairs<br/>5:19 The three beds<br/>6:30 The family returns home<br/>7:40 Lia says sorry<br/>8:53 A repaired chair and a shared meal<br/>10:24 Good night with Popcorn</p><p>💛 Lesson: respect other people's things and say sorry when we make a mistake.<br/>👧 Recommended age: 3 to 7<br/>📖 Source: Robert Southey, “The Story of the Three Bears” (1837), and the popular version with the golden-haired girl (Flora Annie Steel, 1918), both in the public domain. Original children's retelling by Popcorn Tales.</p><p>On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, calm sounds. Also in Portuguese on Pipoca Conta.</p><p>🎵 Music: original Popcorn Tales score and jingle. Public domain/CC0 and synthesized sound effects.<br/>🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.</p><p>▶️ Video version: https://youtu.be/lhBmfN_pQyo</p>]]></description>
+      <content:encoded><![CDATA[<p>In an English forest, Lia follows a butterfly and discovers a bear family's home. Today Popcorn tells “Goldilocks and the Three Bears,” a gentle children's adaptation of Robert Southey's classic tale, perfect for bedtime.</p><p>Lia finds three bowls of porridge, three chairs, and three beds. When the family returns, she explains what happened, says sorry, and helps repair the chair. Together, they share a meal, and Lia follows the trail home before sunset.</p><p>⏱️ Chapters<br/>0:00 Opening with Popcorn<br/>0:22 The three bears' cottage<br/>1:41 Lia finds the forest cottage<br/>2:56 The three bowls of porridge<br/>4:07 The three chairs<br/>5:19 The three beds<br/>6:30 The family returns home<br/>7:40 Lia says sorry<br/>8:53 A repaired chair and a shared meal<br/>10:24 Good night with Popcorn</p><p>💛 Lesson: respect other people's things and say sorry when we make a mistake.<br/>👧 Recommended age: 3 to 7<br/>📖 Source: Robert Southey, “The Story of the Three Bears” (1837), and the popular version with the golden-haired girl (Flora Annie Steel, 1918), both in the public domain. Original children's retelling by Popcorn Tales.</p><p>On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, calm sounds. Also in Portuguese on Pipoca Conta.</p><p>🎵 Music: original Popcorn Tales score and jingle. Public domain/CC0 and synthesized sound effects.<br/>🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.</p><p>▶️ Video version: https://youtu.be/lhBmfN_pQyo</p>]]></content:encoded>
+      <itunes:summary>In an English forest, Lia follows a butterfly and discovers a bear family's home. Today Popcorn tells “Goldilocks and the Three Bears,” a gentle children's adaptation of Robert Southey's classic tale, perfect for bedtime.
+
+Lia finds three bowls of porridge, three chairs, and three beds. When the family returns, she explains what happened, says sorry, and helps repair the chair. Together, they share a meal, and Lia follows the trail home before sunset.
+
+⏱️ Chapters
+0:00 Opening with Popcorn
+0:22 The three bears' cottage
+1:41 Lia finds the forest cottage
+2:56 The three bowls of porridge
+4:07 The three chairs
+5:19 The three beds
+6:30 The family returns home
+7:40 Lia says sorry
+8:53 A repaired chair and a shared meal
+10:24 Good night with Popcorn
+
+💛 Lesson: respect other people's things and say sorry when we make a mistake.
+👧 Recommended age: 3 to 7
+📖 Source: Robert Southey, “The Story of the Three Bears” (1837), and the popular version with the golden-haired girl (Flora Annie Steel, 1918), both in the public domain. Original children's retelling by Popcorn Tales.
+
+On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, calm sounds. Also in Portuguese on Pipoca Conta.
+
+🎵 Music: original Popcorn Tales score and jingle. Public domain/CC0 and synthesized sound effects.
+🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.
+
+▶️ Video version: https://youtu.be/lhBmfN_pQyo</itunes:summary>
+      <enclosure url="https://lincolngalera13.github.io/videos-automaticos/pipoca/en/episodes/popcorn-tales-ep30.mp3" length="8674798" type="audio/mpeg"/>
+      <guid isPermaLink="false">popcorn-tales-en-ep30</guid>
+      <pubDate>Mon, 30 Nov 2026 05:27:58 +0000</pubDate>
+      <itunes:duration>00:11:21</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lincolngalera13.github.io/videos-automaticos/pipoca/art/cover_en.jpg"/>
+      <podcast:episode>30</podcast:episode>
+      <link>https://youtu.be/lhBmfN_pQyo</link>
+      <podcast:transcript url="https://lincolngalera13.github.io/videos-automaticos/pipoca/en/transcripts/popcorn-tales-ep30.srt" type="application/x-subrip" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Jack and the Beanstalk</title>
       <itunes:title>Jack and the Beanstalk</itunes:title>
