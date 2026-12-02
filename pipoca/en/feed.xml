@@ -33,7 +33,50 @@ Disclosure: narration uses a synthetic (AI-generated) voice. Stories, characters
     <podcast:locked owner="lincoln.galera@gmail.com">no</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <generator>pipoca build_feed.py</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 05:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:11:11 +0000</lastBuildDate>
+    <item>
+      <title>Thumbelina</title>
+      <itunes:title>Thumbelina</itunes:title>
+      <description><![CDATA[<p>A barley seed, a tulip that opens, and a girl no bigger than a thumb begin a journey through rivers, fields, and flowers... Today Popcorn tells "Thumbelina", a gentle retelling of Hans Christian Andersen's tale, perfect for bedtime. 🌷🦉</p><p>Thumbelina meets a toad, a beetle, Field Mouse, and Mr Mole. When she finds a tired swallow in winter, she cares for it with kindness. In spring, the swallow carries her to the land of flowers, where Thumbelina chooses her own path and receives wings. A peaceful story about care, kindness, and respecting choices.</p><p>⏱️ Chapters<br/>0:00 Opening<br/>0:20 The seed and the tulip<br/>1:35 The lily pad on the river<br/>2:48 The beetle and the meadow<br/>3:58 The path through winter<br/>5:19 Field Mouse's home<br/>6:34 The tunnel and the swallow<br/>7:43 A choice in spring<br/>8:47 The land of flowers<br/>10:05 Good night with Popcorn</p><p>💛 Lesson: the kindness we give always comes back to us.<br/>👧 Recommended age: 3 to 7<br/>📖 Source: Hans Christian Andersen, "Tommelise" (1835), public domain. Original children's retelling by Popcorn Tales.</p><p>On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, watercolor illustrations, and calm sounds. Also in Portuguese on Pipoca Conta.</p><p>🎵 Music: original Popcorn Tales score and jingle. Sound effects public domain/CC0 and synthesized.<br/>🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.</p><p>▶️ Video version: https://youtu.be/Op-Q-3KGkRU</p>]]></description>
+      <content:encoded><![CDATA[<p>A barley seed, a tulip that opens, and a girl no bigger than a thumb begin a journey through rivers, fields, and flowers... Today Popcorn tells "Thumbelina", a gentle retelling of Hans Christian Andersen's tale, perfect for bedtime. 🌷🦉</p><p>Thumbelina meets a toad, a beetle, Field Mouse, and Mr Mole. When she finds a tired swallow in winter, she cares for it with kindness. In spring, the swallow carries her to the land of flowers, where Thumbelina chooses her own path and receives wings. A peaceful story about care, kindness, and respecting choices.</p><p>⏱️ Chapters<br/>0:00 Opening<br/>0:20 The seed and the tulip<br/>1:35 The lily pad on the river<br/>2:48 The beetle and the meadow<br/>3:58 The path through winter<br/>5:19 Field Mouse's home<br/>6:34 The tunnel and the swallow<br/>7:43 A choice in spring<br/>8:47 The land of flowers<br/>10:05 Good night with Popcorn</p><p>💛 Lesson: the kindness we give always comes back to us.<br/>👧 Recommended age: 3 to 7<br/>📖 Source: Hans Christian Andersen, "Tommelise" (1835), public domain. Original children's retelling by Popcorn Tales.</p><p>On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, watercolor illustrations, and calm sounds. Also in Portuguese on Pipoca Conta.</p><p>🎵 Music: original Popcorn Tales score and jingle. Sound effects public domain/CC0 and synthesized.<br/>🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.</p><p>▶️ Video version: https://youtu.be/Op-Q-3KGkRU</p>]]></content:encoded>
+      <itunes:summary>A barley seed, a tulip that opens, and a girl no bigger than a thumb begin a journey through rivers, fields, and flowers... Today Popcorn tells "Thumbelina", a gentle retelling of Hans Christian Andersen's tale, perfect for bedtime. 🌷🦉
+
+Thumbelina meets a toad, a beetle, Field Mouse, and Mr Mole. When she finds a tired swallow in winter, she cares for it with kindness. In spring, the swallow carries her to the land of flowers, where Thumbelina chooses her own path and receives wings. A peaceful story about care, kindness, and respecting choices.
+
+⏱️ Chapters
+0:00 Opening
+0:20 The seed and the tulip
+1:35 The lily pad on the river
+2:48 The beetle and the meadow
+3:58 The path through winter
+5:19 Field Mouse's home
+6:34 The tunnel and the swallow
+7:43 A choice in spring
+8:47 The land of flowers
+10:05 Good night with Popcorn
+
+💛 Lesson: the kindness we give always comes back to us.
+👧 Recommended age: 3 to 7
+📖 Source: Hans Christian Andersen, "Tommelise" (1835), public domain. Original children's retelling by Popcorn Tales.
+
+On Popcorn Tales, Popcorn the owl opens and closes every story. Gentle narration, watercolor illustrations, and calm sounds. Also in Portuguese on Pipoca Conta.
+
+🎵 Music: original Popcorn Tales score and jingle. Sound effects public domain/CC0 and synthesized.
+🤖 Narrated with a synthetic (AI-generated) voice. Original story and characters.
+
+▶️ Video version: https://youtu.be/Op-Q-3KGkRU</itunes:summary>
+      <enclosure url="https://lincolngalera13.github.io/videos-automaticos/pipoca/en/episodes/popcorn-tales-ep32.mp3" length="8431577" type="audio/mpeg"/>
+      <guid isPermaLink="false">popcorn-tales-en-ep32</guid>
+      <pubDate>Wed, 02 Dec 2026 05:05:36 +0000</pubDate>
+      <itunes:duration>00:11:01</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://lincolngalera13.github.io/videos-automaticos/pipoca/art/cover_en.jpg"/>
+      <podcast:episode>32</podcast:episode>
+      <link>https://youtu.be/Op-Q-3KGkRU</link>
+      <podcast:transcript url="https://lincolngalera13.github.io/videos-automaticos/pipoca/en/transcripts/popcorn-tales-ep32.srt" type="application/x-subrip" language="en" rel="captions"/>
+    </item>
     <item>
       <title>The Steadfast Tin Soldier</title>
       <itunes:title>The Steadfast Tin Soldier</itunes:title>
